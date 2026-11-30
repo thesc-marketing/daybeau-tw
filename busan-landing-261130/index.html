@@ -85,12 +85,13 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
 .cs .btn{display:flex;align-items:center;justify-content:center;margin-top:12px;background:var(--ln);color:#fff;font-size:17px;font-weight:900;border-radius:10px;padding:14px 0;text-decoration:none}
 /* 위치 */
 .loc{margin-top:14px;border:1px solid var(--line);border-radius:14px;overflow:hidden}
-.loc img{width:100%;aspect-ratio:16/8;object-fit:cover;object-position:50% 45%}
+.loc img{display:block;width:100%;aspect-ratio:780/460;object-fit:cover}
 .loc .in{padding:14px}
 .loc .r{display:flex;gap:10px;padding:7px 0;font-size:13.5px;line-height:1.45}
 .loc .r span{flex:0 0 52px;color:var(--mute);font-weight:700;font-size:12.5px;padding-top:1px}
 .loc .r b{font-weight:800}.loc .r small{display:block;color:var(--sub);font-weight:500;font-size:12.5px}
-.loc .cp{margin-top:8px;width:100%;border:1px solid var(--line);border-radius:10px;padding:11px 0;font-size:14px;font-weight:800;color:var(--navy)}
+.loc .cp{margin-top:8px;width:100%;border:1px solid var(--line);border-radius:10px;padding:11px 0;font-size:14px;font-weight:800;color:var(--navy);background:#fff}
+.loc .cp.main{background:var(--navy);border-color:var(--navy);color:#fff}
 .foot{text-align:center;font-size:11px;color:var(--mute);padding:28px 16px 8px;line-height:1.6}
 /* 하단 고정 바 */
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:20}
@@ -110,7 +111,7 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
 <div class="sl"><img src="ref/시설/f2.png" alt="" style="object-position:35% 50%"></div>
 <div class="sl"><img src="ref/시설/f3.png" alt="" style="object-position:45% 50%"></div>
 <div class="sl"><img src="ref/시설/f5.png" alt="" style="object-position:30% 50%"></div>
-<div class="cap"><p class="en">DAYBEAU CLINIC</p><h1>DAYBEAU 釜山西面店</h1><p><i></i>韓國釜山・西面站附近</p></div></section>
+<div class="cap"><p class="en">DAYBEAU CLINIC</p><h1>DAYBEAU 釜山西面店</h1><p><i></i>韓國・釜山西面站附近</p></div></section>
 
 <div class="cd"><p class="t">首訪優惠價 <em>12月31日截止</em>・倒數中</p><div class="n" data-cd></div></div>
 
@@ -122,7 +123,7 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
 <div class="more"><b>想做的療程不在上面？</b><p>以上是本月主打優惠。其他療程也歡迎用LINE告訴我們想做的項目，我們會用心協助您以<em style="font-style:normal;font-weight:800;color:var(--blue)">優惠價</em>預約。</p><a data-other href="#">LINE 詢問其他療程 ›</a></div></section>
 
 <section class="sec"><p class="k">CLINIC</p>
-<h2>西面站附近<br>乾淨明亮的<em>皮膚科</em></h2>
+<h2>釜山西面站附近<br>乾淨明亮的<em>皮膚科</em></h2>
 <div class="gal">
 <figure><img src="ref/홈/m2.jpg" alt="" loading="lazy"><figcaption>接待櫃檯</figcaption></figure>
 <figure><img src="ref/시설/f2.png" alt="" loading="lazy"><figcaption>等候區</figcaption></figure>
@@ -142,16 +143,17 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
 <a class="btn" data-line href="#">LINE 中文諮詢</a></div></section>
 
 <section class="sec"><p class="k">LOCATION</p>
-<h2>西面站附近<br>逛街順路就到</h2>
-<div class="loc"><div class="in">
+<h2>釜山西面站附近<br>逛街順路就到</h2>
+<div class="loc"><img src="ref/map.png" alt="DAYBEAU 釜山西面店 地圖" loading="lazy"><div class="in">
 <div class="r"><span>地址</span><div><b>釜山市 釜山鎮區 西面路74<br>Ion City大樓 15樓</b><small>부산 부산진구 서면로 74 아이온시티빌딩 15층</small></div></div>
-<div class="r"><span>交通</span><div><b>地鐵1・2號線 西面站</b><small>給計程車司機看上面的韓文地址即可</small></div></div>
-<button class="cp" type="button" data-copy="부산 부산진구 서면로 74 아이온시티빌딩 15층">複製韓文地址</button></div></div></section>
+<div class="r"><span>交通</span><div><b>釜山地鐵1・2號線 西面站</b><small>搭計程車請給司機看上面的韓文地址</small></div></div>
+<button class="cp main" type="button" data-copy="74 Seomyeon-ro, Busanjin-gu, Busan, South Korea (Ion City Building 15F)">複製地址・貼到Google地圖查看</button>
+<button class="cp" type="button" data-copy="부산 부산진구 서면로 74 아이온시티빌딩 15층">複製韓文地址（給計程車司機）</button></div></div></section>
 
 <p class="foot">DAYBEAU CLINIC 釜山西面店<br>價格以韓元計・限首次到訪・實際療程依醫師諮詢而定</p>
 </div>
 
-<div class="bar"><div class="in"><div class="sum" data-sum></div><a data-line href="#">LINE 諮詢<small>已選項目自動帶入</small></a></div></div>
+<div class="bar"><div class="in"><div class="sum" data-sum></div><a data-line href="#">LINE 諮詢<small>中文回覆・免費諮詢</small></a></div></div>
 
 <script>
 (function(){
@@ -194,7 +196,7 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
   }
   document.querySelectorAll('.menu li').forEach(function(li){li.addEventListener('click',function(){li.classList.toggle('on');upd(true)})});
   document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){
-    var v=b.dataset.copy,done=function(){b.textContent='已複製 ✓';setTimeout(function(){b.textContent='複製韓文地址'},1600)};
+    var v=b.dataset.copy,o=b.textContent,done=function(){b.textContent='已複製 ✓';setTimeout(function(){b.textContent=o},1600)};
     if(navigator.clipboard)navigator.clipboard.writeText(v).then(done,done);else done();})});
   upd(false);
 })();
