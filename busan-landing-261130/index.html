@@ -1,6 +1,6 @@
 <!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex">
-<meta name="robots" content="noindex,nofollow"><title>【初訪限定】釜山西面 拉提・黃金微針優惠｜DAYBEAU釜山西面店</title>
+<title>【初訪限定】釜山西面 拉提・黃金微針優惠｜DAYBEAU釜山西面店</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@500;700;800;900&display=swap" rel="stylesheet">
 <style>
@@ -117,7 +117,7 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
 
 <section class="sec" id="menu"><p class="k">PRICE MENU</p>
 <h2>選好想做的療程<br>用<em>LINE</em>直接諮詢</h2>
-<div class="how"><span><b>STEP 1</b>選擇療程</span><span><b>STEP 2</b>點LINE諮詢</span><span><b>STEP 3</b>按傳送就好</span></div>
+<div class="how"><span><b>STEP 1</b>選擇療程</span><span><b>STEP 2</b>按下方開始諮詢</span><span><b>STEP 3</b>按傳送就好</span></div>
 <ul class="menu"><li data-id="ul" data-n="Ulthera 極線音波 PRIME 100發" data-p="210000"><div class="nm"><b>Ulthera 極線音波 PRIME<em>人氣</em></b><small>100發・不開刀拉提・加發依原價計</small></div><div class="pr"><b>21<small>萬韓元</small></b></div><button class="add" type="button" aria-label="選擇"><span class="a">+ 選擇</span><span class="o">✓ 已選</span></button></li><li data-id="on" data-n="ONDA 微波拉提 20KJ" data-p="89000"><div class="nm"><b>ONDA 微波拉提</b><small>20KJ・雙下巴・輪廓線</small></div><div class="pr"><b>8.9<small>萬韓元</small></b></div><button class="add" type="button" aria-label="選擇"><span class="a">+ 選擇</span><span class="o">✓ 已選</span></button></li><li data-id="po" data-n="Potenza 黃金微針 全臉" data-p="79000"><div class="nm"><b>Potenza 黃金微針<em>超值</em></b><small>全臉・毛孔・膚質・探頭費用另計</small></div><div class="pr"><b>7.9<small>萬韓元</small></b></div><button class="add" type="button" aria-label="選擇"><span class="a">+ 選擇</span><span class="o">✓ 已選</span></button></li><li data-id="rj" data-n="麗珠蘭 Rejuran 2CC" data-p="139000"><div class="nm"><b>麗珠蘭 Rejuran</b><small>2CC・膚質修復</small></div><div class="pr"><b>13.9<small>萬韓元</small></b></div><button class="add" type="button" aria-label="選擇"><span class="a">+ 選擇</span><span class="o">✓ 已選</span></button></li><li data-id="xf" data-n="XERF 雙頻電波 300發" data-p="790000"><div class="nm"><b>XERF 雙頻電波</b><small>300發・深層緊緻</small></div><div class="pr"><b>79<small>萬韓元</small></b></div><button class="add" type="button" aria-label="選擇"><span class="a">+ 選擇</span><span class="o">✓ 已選</span></button></li></ul>
 <p class="note">不含10%附加稅・以韓元結帳・限首次到院<br>初訪優惠不得與其他優惠併用・實際療程內容以到院諮詢結果為準</p>
 <div class="more"><b>想做的療程不在上面？</b><p>以上是本月主打的初訪優惠。其他療程也歡迎用LINE詢問價格，有優惠的項目會一併告訴您。</p><a data-other href="#">LINE 詢問其他療程 ›</a></div></section>
@@ -153,7 +153,7 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
 <p class="foot">DAYBEAU釜山西面店<br>所有價格不含10%附加稅，以韓元結帳<br>初訪優惠限首次到院，不得與其他優惠併用<br>實際療程內容以到院諮詢結果為準，效果與恢復期因人而異<br>療程後可能出現暫時性紅腫、瘀青、刺痛等反應</p>
 </div>
 
-<div class="bar"><div class="in"><div class="sum" data-sum></div><a data-line href="#">LINE 諮詢<small>中文回覆・免費諮詢</small></a></div></div>
+<div class="bar"><div class="in"><div class="sum" data-sum></div><a data-line data-bt href="#">LINE 諮詢<small>中文回覆・免費諮詢</small></a></div></div>
 
 <script>
 (function(){
@@ -189,6 +189,7 @@ button{font:inherit;border:0;background:none;cursor:pointer;color:inherit}
       ?'<small>已選 '+on.length+' 項・未稅合計</small><b>'+(t/10000).toLocaleString('zh-TW',{maximumFractionDigits:1})+'萬韓元</b>'
       :'<small>先選想做的療程</small><b>可選多項一起問</b>';
     var h=link(msg(names));
+    document.querySelector('[data-bt]').innerHTML=on.length?'用已選療程開始諮詢<small>LINE 中文諮詢</small>':'LINE 諮詢<small>中文回覆・免費諮詢</small>';
     document.querySelectorAll('[data-line]').forEach(function(a){a.href=h});
     var ho=link('您好！我想詢問 DAYBEAU釜山西面店其他療程的價格，我想做的是：');
     document.querySelectorAll('[data-other]').forEach(function(a){a.href=ho});
